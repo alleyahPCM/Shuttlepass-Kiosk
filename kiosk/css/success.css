@@ -1,0 +1,83 @@
+body, html {
+    height: 100%;
+    font-family: 'Quicksand', sans-serif;
+  }
+.cancel-button{
+    background-color: #ddd;
+    outline: solid 1px  #736b60;
+    color: #736b60;
+    padding: 15px;
+    text-align: center;
+    font-size: 28px;
+    margin: 10px auto;
+    transition: 0.3s;
+    border-radius: 20px;
+    width: 40%;
+    text-decoration: none;
+}
+
+  .background-img{
+      background-image:url("../assets/bus.jpg");
+      filter: blur(5px);
+      height: 100%;
+      background-repeat: no-repeat;
+      background-size: cover;
+      filter: brightness(50%);
+  }
+
+  #go-back {
+    display: inline-block;
+    font-size: 24px;
+    padding: 5px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    align-items: center;
+
+  }
+
+  #go-back:hover {
+    color: #736b60;
+  }
+  .head-title{
+    display: flex;
+    justify-content: center;
+  }
+
+  .head-title h1 {
+    margin: 0 auto 0 auto;
+    text-align: center;
+    flex-grow: 1;
+  }
+  
+  .content-main{
+    text-align: left;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color:#Ede7d9 ;
+    border: solid 2px #4b4237;
+    border-radius: 20px;
+    padding: 20px ;
+    padding-bottom: 40px;
+    padding-left: 50px;
+    padding-right: 50px;
+    margin: 10px;
+    min-width: 800px; ;
+    max-width: 80%; /* maximum width of the element */
+    width: auto; /* allow the element to shrink or expand */
+    box-sizing: border-box; /* include padding and border in element width */
+}
+
+.content-info{
+  display: flex;
+  flex-direction: column;
+  justify-content:center;
+  text-align: center;  
+}
+
+#countdown{
+    font-size: 45px;
+    padding-top: 15px;
+}

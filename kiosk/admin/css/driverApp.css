@@ -1,0 +1,363 @@
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+  background-color: #fefefe;
+  margin: 10% auto;
+  padding: 20px;
+  border: 1px solid #888;
+  width: 80%;
+  max-width: 800px;
+
+}
+
+.close-modal {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close-modal:hover,
+.close-modal:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.close {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.modal-columns {
+  display: flex;
+  flex-direction: row;
+  padding-left: 10px;
+}
+
+.modal-column {
+  flex: 1;
+  padding: 10px;
+}
+
+.modal-column:first-child {
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-column h3 {
+  text-align: center;
+}
+
+/* CSS styles for stops container */
+#stops-container {
+  margin-top: 20px;
+}
+
+.stop-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.stop-row input.short-input {
+  width: 80px;
+  margin: 12px;
+}
+
+.remove-stop {
+  margin-left: 10px;
+  font-size: 12px;
+}
+
+.centered-button {
+  display: flex;
+  justify-content: center;
+}
+
+#CreateAccModal {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  background-color: #ccc;
+
+}
+
+#CreateAccModal:hover {
+  background-color: #888;
+  color: #fefefe;
+}
+
+
+.container {
+  display: flex;
+  justify-content: space-between;
+}
+
+button {
+  margin-top: 5px;
+}
+td{
+  margin-top: 8px;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+
+.card-title {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+#stopsModal {
+  display: none;
+  position: fixed;
+  z-index: 1;
+  right: 0;
+  top: 0;
+  height: 100vh;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+#stopsModal .modal-content {
+  background-color: #fefefe;
+  margin: 6% auto;
+  padding: 2%;
+  border: 1px solid #888;
+  width: 40%;
+  display: flex;
+
+  flex-direction: column;
+}
+
+#stopsModal .close-stops {
+  color: #aaa;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-right: auto;
+}
+
+.stops-prices-container {
+  display: flex;
+}
+
+.stops-column,
+.prices-column {
+  flex: 1;
+  padding: 10px;
+
+}
+
+.stops-column h3,
+.prices-column h3 {
+  text-align: center;
+}
+
+.stops-column ul {
+  list-style-type: none;
+  padding: 0;
+  margin-left: 21%;
+}
+
+.prices-column ul {
+  list-style-type: none;
+  padding: 0;
+  margin-left: 35%;
+}
+
+
+.stops-column li,
+.prices-column li {
+  margin-bottom: 10px;
+}
+
+.full-width {
+width: 100%;
+box-sizing: border-box;
+}
+
+
+body,
+html {
+height: 100%;
+font-family: 'Quicksand', sans-serif;
+font-size:17px;
+
+}
+
+.background-img {
+background-image: url("../../assets/bus.jpg");
+filter: blur(5px);
+height: 100%;
+background-repeat: no-repeat;
+background-size: cover;
+filter: brightness(50%);
+}
+
+.greetings {
+text-align: center;
+position: fixed;
+top: 40px; /* Adjust the desired distance from the top */
+left: 50%;
+transform: translateX(-50%);
+background-color: #ede7d9;
+border: solid 2px #4b4237;
+border-radius: 20px;
+padding: 20px;
+padding-bottom: 40px;
+margin: 0 auto;
+min-width: 80vw;
+max-width: 1200px;
+min-height: 90vh; /* Adjust the desired minimum height */
+max-height: calc(90vh - 20px);
+box-sizing: border-box;
+}
+
+.content-main{
+text-align: center;
+position: fixed;
+top: 100px; /* Adjust the desired distance from the top */
+left: 50%;
+transform: translateX(-50%);
+background-color: #ede7d9;
+border:none;
+border-radius: 20px;
+
+padding-bottom: 40px;
+margin: 0 auto;
+min-width: 70vw;
+max-width: 1200px;
+min-height: 60vh; /* Adjust the desired minimum height */
+max-height: calc(70vh - 20px);
+box-sizing: border-box;
+
+}
+
+.navbar-custom {
+display: flex;
+align-items: center;
+justify-content: space-between;
+  padding: 10px;
+}
+
+.custom-dropdown {
+display: flex;
+align-items: center;
+margin-right: auto;
+}
+
+.custom-dropdown .btn {
+background: none;
+border: none;
+color: #000;
+font-size: 20px;
+margin-right: 10px;
+}
+
+.custom-dropdown .dropdown-menu {
+min-width: 120px;
+right: 0;
+left: auto;
+}
+
+.nav.nav-tabs {
+display: flex;
+justify-content: flex-end;
+padding: 10px 0;
+}
+
+.nav.nav-tabs .nav-item {
+margin: 0 10px;
+}
+
+.nav.nav-tabs .nav-link {
+color: #000;
+}
+
+.nav.nav-tabs .nav-link.active {
+font-weight: bold;
+}
+.card-header{
+bottom:0;
+}
+
+table {
+  overflow: auto;
+  display: block;
+  height: 60vh;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  position: sticky;
+  top: 0;
+  background-color: white;
+}
+
+tbody > tr:nth-of-type(odd) {
+  background-color: #f8f8f8;
+}
+
+tbody > tr:nth-of-type(even) {
+  background-color: #ffffff;
+}
+
+tbody > tr {
+  display: table-row;
+}
+
+td,
+th {
+  padding: 8px;
+  border: 1px solid #dddddd;
+  text-align: left;
+}
+
+th {
+  font-weight: bold;
+}
+
+/* Add this CSS rule to make the table header and body span the entire width */
+thead,
+tbody {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+}
+
+/* Add this CSS rule to make the table header cells span the entire width */
+th {
+  width: calc(100% / var(--column-count));
+}

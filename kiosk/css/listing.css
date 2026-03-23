@@ -1,0 +1,153 @@
+
+body,
+html {
+  height: 100%;
+  font-family: "Quicksand", sans-serif;
+}
+
+.background-img {
+  background-image: url("../assets/bus.jpg");
+  filter: blur(5px);
+  height: 100%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  filter: brightness(50%);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  background-color: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #888;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #555;
+}
+
+::-webkit-scrollbar-track,
+::-webkit-scrollbar-track:hover {
+  background-color: #f1f1f1;
+}
+
+#go-back {
+  display: inline-block;
+  font-size: 24px;
+  padding: 5px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  align-items: center;
+}
+
+.overflow-no{
+  overflow: auto;
+  max-width: 1200px;
+  max-height: calc(100vh - 170px);
+  margin-bottom:-20px;
+}
+#go-back:hover {
+  color: #736b60;
+}
+
+.head-title {
+  display: flex;
+  justify-content: center;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  width: 100%;
+  background-color: #ede7d9;
+  margin:10px;
+}
+
+.head-title h1 {
+  margin: 0 auto;
+  text-align: center;
+  flex-grow: 1;
+}
+
+.content-main {
+  margin-top: 50px;
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #ede7d9;
+  border: solid 2px #4b4237;
+  border-radius: 20px;
+  padding: 20px;
+  padding-right: 30px;
+  padding-bottom: 40px;
+  margin: 10px auto;
+  width: 80%;
+min-height:90vh;
+  max-width: 1200px;
+  max-height: calc(100vh - 40px);
+  box-sizing: border-box;
+
+}
+
+.content-table {
+  margin-top: 50px;
+  border-collapse: collapse;
+  margin:0px;
+  font-size: 20px;
+  width: 100%;
+  table-layout: fixed;
+  font-weight: bold;
+  position: relative;
+  z-index: 0;
+}
+.content-table tbody {
+  margin-top: -50px; /* Set negative margin equal to the height of the table header */
+  overflow-y: auto;
+}
+.content-table thead {
+  position: sticky;
+  top:0;
+  background-color: #a49694;
+  color: #4b4237;
+  text-align: center;
+  border-radius: 100px;
+  z-index: 1;
+}
+
+.content-table th,
+td {
+  padding: 12px 15px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.content-table th {
+  font-weight: bold;
+}
+
+
+.content-table td {
+  border-bottom: solid 1px #736b60;
+}
+
+.content-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.content-table tbody tr:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+  cursor: pointer;
+}
+
+.content-table tbody tr:hover td {
+  background-color: rgba(0, 0, 0, 0.1);
+} 
+ 
+h5{
+display:block;
+width:100%;
+background-color:#ede7d9;
+}

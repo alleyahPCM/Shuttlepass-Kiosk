@@ -1,0 +1,94 @@
+body,
+html {
+  height: 100%;
+  font-family: 'Quicksand', sans-serif;
+}
+
+.background-img {
+  background-image: url("../assets/bus.jpg");
+  filter: blur(5px);
+  height: 100%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  filter: brightness(50%);
+}
+
+.greetings {
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #Ede7d9;
+  border: solid 2px #4b4237;
+  border-radius: 20px;
+  padding: 20px;
+  padding-bottom: 40px;
+  margin: 10px auto;
+  width: 80%;
+  /* set maximum width for greetings div */
+  max-width: 1200px;
+  /* set maximum height for greetings div */
+  max-height: calc(100vh - 20px);
+  /* allow the element to shrink or expand */
+  box-sizing: border-box;
+}
+
+#my-div {
+  padding: 30px;
+  font-size: 100px;
+  padding-bottom: 70px;
+margin-bottom: 130px;
+}
+
+.button {
+  margin: 10px;
+  padding: 10px;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:link,
+a:visited {
+  background-color: #ddd;
+  border: solid 1px #736b60;
+  color: #736b60;
+  padding: 25px;
+  text-align: center;
+  font-size: 64px;
+  margin: 10px auto;
+  transition: 0.3s;
+  border-radius: 20px;
+  width: 40%;
+  text-decoration: none;
+
+}
+
+a:hover,
+a:active {
+  background-color: #736b60;
+  color: white;
+}
+
+a {
+  /* styles for larger screens */
+  width: 40%;
+  font-size: 64px;
+  padding: 20px;
+  margin: 10px auto;
+}
+
+@media (max-width: 768px) {
+  a {
+    /* styles for smaller screens */
+    width: 50%;
+    font-size: 48px;
+    padding: 15px;
+  }
+}
+
+h2 {
+  font-size: 50px;
+}
